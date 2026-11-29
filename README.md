@@ -1,6 +1,6 @@
 # Hi, I'm Marco Emilio!
 
-Software Engineer with expertise in artificial intelligence, machine learning, cybersecurity, and decentralized applications.
+Software engineer specializing in artificial intelligence, cybersecurity, and decentralized applications.
 
 I build secure, scalable, high-performance software — from full-stack web applications to AI-powered systems and smart contracts — applying security by design from architecture to deployment.
 
@@ -14,7 +14,7 @@ I build secure, scalable, high-performance software — from full-stack web appl
 
 - **Machine Learning & Deep Learning:** Computer vision, natural language processing (NLP), speech and audio processing, time series, recommender systems and graph machine learning — from model development to production integration.
 
-- **Generative AI:** LLM- and SLM-based applications, AI agents, retrieval-augmented generation (RAG) with vector databases, fine-tuning, prompt engineering, and multimodal generation (text, image, video, and audio).
+- **Generative AI:** LLM-based applications, AI agents, retrieval-augmented generation (RAG) with vector databases, fine-tuning, prompt engineering, and multimodal generation (text, image, video, and audio).
 
 - **Blockchain & Web3:** Decentralized applications (dApps), smart contracts, and integrations across EVM-compatible and Solana ecosystems.
 
