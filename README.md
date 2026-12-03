@@ -8,9 +8,9 @@ I build secure, scalable, high-performance software — from full-stack web appl
 
 - **Software Engineering:** Problem analysis and requirements gathering, systems architecture and planning, software development, software testing and quality assurance, systems maintenance and updates, information security, teamwork, and project management.
 
-- **DevSecOps:** Security within the software development life cycle (SSDLC), implementation of secure CI/CD pipelines, vulnerability analysis and management, container security, cloud environment security, identity and access management (IAM), secrets management, monitoring and incident response, as well as security compliance and governance.
+- **DevSecOps:** Security within the software development life cycle (SSDLC), implementation of secure CI/CD pipelines, vulnerability analysis and management, container security, cloud environment security, identity and access management (IAM), secrets management, monitoring and incident response.
 
-- **Artificial Intelligence:** Identifying problems that can be solved with AI, data engineering and preparation, development of machine learning and deep learning models, natural language processing (NLP), development of applications using generative AI and LLMs, development of intelligent agents (AI agents), computer vision, architecture and planning of artificial intelligence systems, MLOps and LLMOps, integration of AI models into applications, optimization of AI models and applications, security of artificial intelligence applications, monitoring and evaluation, as well as AI governance, ethics, and responsibility.
+- **Artificial Intelligence:** Identifying problems that can be solved with AI, data engineering and preparation, development of machine learning and deep learning models, natural language processing (NLP), development of applications using generative AI and LLMs, development of intelligent agents (AI agents), computer vision, architecture and planning of artificial intelligence systems, MLOps and LLMOps, integration of AI models into applications, optimization of AI models and applications, security of artificial intelligence applications, monitoring and evaluation.
 
 - **Blockchain & Web3:** Development of solutions based on Distributed Ledger Technology (DLT), smart contract development, and decentralized applications (dApps).
 
