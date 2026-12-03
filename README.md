@@ -2,8 +2,6 @@
 
 Software engineer specializing in artificial intelligence, cybersecurity, and decentralized applications.
 
-I build secure, scalable, high-performance software — from full-stack web applications to AI-powered systems and smart contracts — applying security by design from architecture to deployment.
-
 ## Areas of Expertise
 
 - **Software Engineering:** Problem analysis and requirements gathering, systems architecture and planning, software development, software testing and quality assurance, systems maintenance and updates, information security, teamwork, and project management.
