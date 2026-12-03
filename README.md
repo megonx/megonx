@@ -6,17 +6,13 @@ I build secure, scalable, high-performance software — from full-stack web appl
 
 ## Areas of Expertise
 
-- **Software Engineering:** Full-stack development with TypeScript, Next.js, React, Node.js, Python, and Java, focused on software architecture, scalability, performance, and maintainability.
+- **Software Engineering:** Problem analysis and requirements gathering, systems architecture and planning, software development, software testing and quality assurance, systems maintenance and updates, information security, teamwork, and project management.
 
-- **Application Security (AppSec):** SSDLC, OWASP-aligned practices, threat modeling, secure code review, API security, and vulnerability management.
+- **DevSecOps:** Security within the software development life cycle (SSDLC), implementation of secure CI/CD pipelines, vulnerability analysis and management, container security, cloud environment security, identity and access management (IAM), secrets management, monitoring and incident response, as well as security compliance and governance.
 
-- **DevSecOps & Cloud:** CI/CD pipelines with integrated security controls, process automation, containerization and orchestration, monitoring and observability, and cloud infrastructure.
+- **Artificial Intelligence:** Expertise in machine learning, deep learning, generative AI, and autonomous agents.
 
-- **Machine Learning & Deep Learning:** Computer vision, natural language processing (NLP), speech and audio processing, time series, recommender systems and graph machine learning — from model development to production integration.
-
-- **Generative AI:** LLM-based applications, AI agents, retrieval-augmented generation (RAG) with vector databases, fine-tuning, prompt engineering, and multimodal generation (text, image, video, and audio).
-
-- **Blockchain & Web3:** Decentralized applications (dApps), smart contracts, and integrations across EVM-compatible and Solana ecosystems.
+- **Blockchain & Web3:** Development of solutions based on Distributed Ledger Technology (DLT), smart contract development, and decentralized applications (dApps).
 
 ## GitHub Activity
 
