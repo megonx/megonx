@@ -8,7 +8,7 @@ Software engineer specializing in artificial intelligence, cybersecurity, and de
 
 - **DevSecOps:** Security within the software development life cycle (SSDLC), implementation of secure CI/CD pipelines, vulnerability analysis and management, container security, cloud environment security, identity and access management (IAM), secrets management, monitoring and incident response.
 
-- **Artificial Intelligence:** Identifying problems that can be solved with AI, data engineering and preparation, development of machine learning and deep learning models, natural language processing (NLP), development of applications using generative AI and LLMs, development of intelligent agents (AI agents), computer vision, architecture and planning of artificial intelligence systems, MLOps and LLMOps, integration of AI models into applications, optimization of AI models and applications, security of artificial intelligence applications, monitoring and evaluation.
+- **Artificial Intelligence:** Identifying problems that can be solved with AI, data engineering and preparation, development of machine learning and deep learning models, natural language processing (NLP), computer vision, architecture and planning of artificial intelligence systems, development of applications using generative AI and LLMs, development of intelligent agents (AI agents), MLOps and LLMOps, as well as the optimization, monitoring, and evaluation of AI models and applications.
 
 - **Blockchain & Web3:** Development of solutions based on Distributed Ledger Technology (DLT), smart contract development, and decentralized applications (dApps).
 
