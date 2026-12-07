@@ -6,11 +6,11 @@ Software engineer specializing in artificial intelligence, cybersecurity, and de
 
 - **Software Engineering:** Problem analysis and requirements gathering; systems architecture and planning; software development; software testing and quality assurance; systems maintenance and updates; information security; teamwork and project management.
 
-- **DevSecOps:** Implementation of a Secure Software Development Life Cycle (SSDLC), encompassing operational planning, threat modeling, version control, automation, secure coding, SAST, builds, packaging, Software Composition Analysis (SCA), SBOM generation, and artifact signing. Implementation of functional and security testing, release management, security validations, secure CI/CD pipelines, and automated deployment with the enforcement of security policies. Ongoing involvement in the administration and security of infrastructure, containers, and cloud environments, including IAM management, observability, vulnerability analysis and management, threat detection, and incident response.
+- **DevSecOps:** Secure Software Development Life Cycle (SSDLC) implementation; operational planning; threat modeling; version control; automation; secure coding; Static Application Security Testing (SAST); Software Composition Analysis (SCA); IaC scanning; Software Bill of Materials (SBOM) generation; artifact signing; builds and packaging; functional and security testing (DAST, IAST, and API security testing); release management; security validation; secure CI/CD pipelines; automated deployment; security policy enforcement; infrastructure, container, and cloud security; Identity and Access Management (IAM); observability; vulnerability analysis and management; threat detection; and incident response.
 
 - **Artificial Intelligence:** Identification of problems that can be solved with AI; data engineering and preparation; development of machine learning and deep learning models; natural language processing (NLP); computer vision; architecture and planning of artificial intelligence systems; development of applications using generative AI and LLMs; development of AI agents; MLOps and LLMOps; as well as the optimization, monitoring, and evaluation of AI models and applications.
 
-- **Blockchain & Web3:** Development of solutions based on Distributed Ledger Technology (DLT); smart contract development; and decentralized applications (dApps).
+- **Blockchain & Web3:** Development of solutions based on Distributed Ledger Technology (DLT); smart contract development; and decentralized application (dApp) development.
 
 ## GitHub Activity
 
